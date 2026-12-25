@@ -35,6 +35,7 @@ script-src 'self' 'wasm-unsafe-eval' https://accounts.google.com https://maps.go
 style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; \
 font-src 'self' data: https://fonts.gstatic.com; \
 img-src 'self' data: blob: https://$SUPABASE https://*.googleusercontent.com https://maps.gstatic.com https://*.googleapis.com https://*.ggpht.com; \
+media-src 'self' blob: https://$SUPABASE; \
 connect-src 'self' data: blob: https://$SUPABASE wss://$SUPABASE https://*.googleusercontent.com https://fonts.gstatic.com https://photon.komoot.io https://maps.googleapis.com https://api.stripe.com https://accounts.google.com; \
 frame-src https://accounts.google.com https://js.stripe.com https://hooks.stripe.com; \
 worker-src 'self' blob:; \
